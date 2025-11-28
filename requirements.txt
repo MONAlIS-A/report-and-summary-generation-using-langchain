@@ -1,0 +1,21 @@
+# integrate lanchain
+langchain
+langchain-core
+
+# integrate huggingface
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment management
+python-dotenv
+
+# Machine learning Utilities
+scikit-learn
+numpy
+tensorflow
+torch
+flax
+
+# Web framework
+streamlit
